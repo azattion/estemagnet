@@ -13,7 +13,7 @@ import { Sparkles } from 'lucide-vue-next'
           <span class="font-display font-bold text-lg">EsteMagnet</span>
         </div>
         <p class="text-sm text-[#A39B90] leading-relaxed">
-          Превращаем любимые фотографии со смартфона в плотные, яркие фотомагниты ручной сборки.
+          Интернет-магазин фотомагнитов в Бишкеке. Превращаем любимые фотографии со смартфона в плотные, яркие магниты ручной сборки.
         </p>
       </div>
 
@@ -28,14 +28,14 @@ import { Sparkles } from 'lucide-vue-next'
       </div>
 
       <div>
-        <h4 class="text-white font-semibold text-sm mb-3">Оформление без предоплаты</h4>
+        <h4 class="text-white font-semibold text-sm mb-3">Работаем в Бишкеке · Без предоплаты</h4>
         <p class="text-sm text-[#A39B90] leading-relaxed">
-          Оформите заказ прямо на сайте — менеджер проверит макеты, свяжется с вами для подтверждения и согласует удобную доставку.
+          Самовывоз и курьерская доставка по г. Бишкек, а также отправка по Кыргызстану. Оформите заявку на сайте — менеджер проверит макеты и свяжется с вами для подтверждения.
         </p>
       </div>
     </div>
     <div class="border-t border-white/10 py-4 text-center text-xs text-[#7A7267]">
-      © {{ new Date().getFullYear() }} EsteMagnet · Vue 3 + Spring Boot + PostgreSQL
+      © {{ new Date().getFullYear() }} EsteMagnet · Бишкек, Кыргызстан
     </div>
   </footer>
 </template>

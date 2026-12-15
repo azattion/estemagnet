@@ -69,7 +69,7 @@ function productCardGradient(type: string, index: number): string {
         <div class="lg:col-span-6 space-y-6">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFF0EA] text-[#B84321] text-xs font-semibold border border-[#F5D3C6]">
             <Sparkles class="w-3.5 h-3.5" />
-            Печать премиальных фотомагнитов с ваших фото
+            Интернет-магазин фотомагнитов в Бишкеке
           </div>
 
           <h1 class="font-display font-extrabold text-4xl sm:text-5xl tracking-tight leading-[1.1] text-[#1A1816]">
@@ -138,7 +138,7 @@ function productCardGradient(type: string, index: number): string {
             <div class="mt-5 flex items-center justify-between bg-white/85 backdrop-blur-xs rounded-2xl px-4 py-3 border border-[#E2D9CC]">
               <div>
                 <p class="text-xs text-[#7A7267]">Набор от 6 штук</p>
-                <p class="font-display font-bold text-base">от 790 ₽</p>
+                <p class="font-display font-bold text-base">от 790 сом</p>
               </div>
               <RouterLink
                 to="/create/square-5x5"

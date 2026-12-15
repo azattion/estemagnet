@@ -9,7 +9,7 @@ const cart = useCartStore()
   <header class="sticky top-0 z-40">
     <!-- Announcement bar -->
     <div class="bg-[#1A1816] text-[#FAF8F5] text-xs sm:text-sm py-2 px-4 text-center tracking-wide">
-      <span>Бесплатная доставка при заказе от 3 000 ₽ · Печать за 1–2 дня · Оплата при подтверждении</span>
+      <span>Работаем в Бишкеке · Бесплатная доставка по городу от 3 000 сом · Печать за 1–2 дня</span>
     </div>
 
     <!-- Main nav -->
@@ -21,7 +21,7 @@ const cart = useCartStore()
           </div>
           <div class="leading-tight">
             <span class="font-display font-extrabold text-lg tracking-tight block">EsteMagnet</span>
-            <span class="text-[10px] uppercase tracking-widest text-[#7A7267] block -mt-0.5">Фотомагниты</span>
+            <span class="text-[10px] uppercase tracking-widest text-[#7A7267] block -mt-0.5">Бишкек · Фотомагниты</span>
           </div>
         </RouterLink>
 

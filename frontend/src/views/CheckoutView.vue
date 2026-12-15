@@ -125,7 +125,7 @@ async function submitOrder() {
                 v-model="customerPhone"
                 type="tel"
                 required
-                placeholder="+7 (999) 123-45-67"
+                placeholder="+996 (700) 123-456"
                 class="w-full rounded-2xl border border-[#DDD5C9] bg-[#FAF8F5] px-4 py-3 text-sm focus:outline-none focus:border-[#D95D39]"
               />
             </div>
@@ -148,9 +148,9 @@ async function submitOrder() {
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
             <button
               v-for="opt in [
-                { id: 'COURIER', label: 'Курьером', desc: 'По городу', icon: Truck },
-                { id: 'PICKUP', label: 'Самовывоз', desc: 'Бесплатно', icon: Store },
-                { id: 'SHIPPING', label: 'Почта / СДЭК', desc: 'По стране', icon: Package },
+                { id: 'COURIER', label: 'Курьером', desc: 'По Бишкеку', icon: Truck },
+                { id: 'PICKUP', label: 'Самовывоз', desc: 'Бишкек, бесплатно', icon: Store },
+                { id: 'SHIPPING', label: 'Доставка по КР', desc: 'В регионы', icon: Package },
               ]"
               :key="opt.id"
               type="button"
@@ -174,7 +174,7 @@ async function submitOrder() {
               v-model="deliveryAddress"
               type="text"
               required
-              placeholder="Город, улица, дом, квартира"
+              placeholder="Бишкек, улица, дом, квартира"
               class="w-full rounded-2xl border border-[#DDD5C9] bg-[#FAF8F5] px-4 py-3 text-sm focus:outline-none focus:border-[#D95D39]"
             />
           </div>

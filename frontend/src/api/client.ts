@@ -70,11 +70,10 @@ export const api = {
 }
 
 export function formatPrice(amount: number): string {
-  return new Intl.NumberFormat('ru-RU', {
-    style: 'currency',
-    currency: 'RUB',
+  const formatted = new Intl.NumberFormat('ru-RU', {
     maximumFractionDigits: 0,
   }).format(amount)
+  return `${formatted} сом`
 }
 
 export function calculatePackPrice(product: Product, packSize: number): number {
