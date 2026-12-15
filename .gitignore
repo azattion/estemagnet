@@ -1,0 +1,18 @@
+# Dependencies & builds
+frontend/node_modules/
+frontend/dist/
+backend/build/
+backend/.gradle/
+backend/uploads/
+
+# Vercel & env
+.vercel/
+.env
+.env.local
+
+# OS & IDE
+.DS_Store
+.idea/
+*.iml
+.vercel
+.env*

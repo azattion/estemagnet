@@ -1,0 +1,17 @@
+# syntax=docker/dockerfile:1
+
+FROM gradle:8.13-jdk21-alpine AS builder
+WORKDIR /app
+COPY build.gradle settings.gradle ./
+COPY src ./src
+RUN gradle --no-daemon bootJar -x test
+
+FROM eclipse-temurin:21-jre-alpine
+WORKDIR /app
+COPY --from=builder /app/build/libs/*.jar app.jar
+
+# Vercel container functions route HTTP traffic to port 80 by default (or $PORT)
+ENV PORT=80
+EXPOSE 80
+
+ENTRYPOINT ["java", "-XX:MaxRAMPercentage=75.0", "-Djava.security.egd=file:/dev/./urandom", "-jar", "/app/app.jar"]
