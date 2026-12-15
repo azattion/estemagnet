@@ -300,7 +300,7 @@ function addToCart() {
             class="hidden"
             @change="handleFiles(($event.target as HTMLInputElement).files)"
           />
-          <div class="w-14 h-14 rounded-2xl bg-[#FFF0EA] text-[#D95D39] flex items-center justify-center mx-auto mb-3">
+          <div class="w-14 h-14 rounded-2xl bg-[#F2ECE3] text-[#1A1816] flex items-center justify-center mx-auto mb-3">
             <Upload class="w-7 h-7" />
           </div>
           <p class="font-display font-bold text-lg mb-1">
@@ -559,7 +559,7 @@ function addToCart() {
           </button>
 
           <p class="text-[11px] text-center text-[#7A7267] flex items-center justify-center gap-1">
-            <Sparkles class="w-3.5 h-3.5 text-[#D95D39]" />
+            <Sparkles class="w-3.5 h-3.5 text-[#5C544B]" />
             Без онлайн-оплаты — подтвердим макеты перед печатью
           </p>
         </div>

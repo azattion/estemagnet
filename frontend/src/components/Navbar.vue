@@ -16,7 +16,7 @@ const cart = useCartStore()
     <div class="bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#E8E2D9]">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         <RouterLink to="/" class="flex items-center gap-2.5 group">
-          <div class="w-9 h-9 rounded-xl bg-[#D95D39] text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <div class="w-9 h-9 rounded-xl bg-[#1A1816] text-white flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
             <Sparkles class="w-5 h-5" />
           </div>
           <div class="leading-tight">

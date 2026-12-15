@@ -44,7 +44,7 @@ function goToCheckout() {
       >
         <div class="px-6 py-4 bg-white border-b border-[#E8E2D9] flex items-center justify-between">
           <div class="flex items-center gap-2.5">
-            <ShoppingBag class="w-5 h-5 text-[#D95D39]" />
+            <ShoppingBag class="w-5 h-5 text-[#1A1816]" />
             <h2 class="font-display font-bold text-lg">Ваша корзина</h2>
             <span class="text-xs px-2 py-0.5 rounded-full bg-[#F2ECE3] text-[#5C544B] font-semibold">
               {{ cart.totalCount }}

@@ -128,11 +128,11 @@ onMounted(fetchOrders)
             <p class="font-semibold text-base mt-1">{{ order.customerName }}</p>
             <div class="flex flex-wrap items-center gap-4 text-xs text-[#5C544B] mt-1">
               <span class="inline-flex items-center gap-1">
-                <Phone class="w-3.5 h-3.5 text-[#D95D39]" />
+                <Phone class="w-3.5 h-3.5 text-[#5C544B]" />
                 {{ order.customerPhone }}
               </span>
               <span v-if="order.deliveryAddress" class="inline-flex items-center gap-1">
-                <MapPin class="w-3.5 h-3.5 text-[#D95D39]" />
+                <MapPin class="w-3.5 h-3.5 text-[#5C544B]" />
                 {{ order.deliveryMethod }}: {{ order.deliveryAddress }}
               </span>
             </div>

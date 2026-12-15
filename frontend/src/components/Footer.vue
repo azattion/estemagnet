@@ -7,7 +7,7 @@ import { Sparkles } from 'lucide-vue-next'
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
       <div>
         <div class="flex items-center gap-2.5 text-white mb-3">
-          <div class="w-8 h-8 rounded-lg bg-[#D95D39] flex items-center justify-center">
+          <div class="w-8 h-8 rounded-lg bg-white/15 text-white flex items-center justify-center">
             <Sparkles class="w-4 h-4" />
           </div>
           <span class="font-display font-bold text-lg">EsteMagnet</span>

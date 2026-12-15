@@ -41,7 +41,7 @@ onMounted(async () => {
       class="bg-white rounded-3xl border border-[#E8E2D9] p-8 sm:p-10 shadow-sm space-y-6"
     >
       <div class="text-center space-y-3">
-        <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+        <div class="w-16 h-16 rounded-full bg-[#F2ECE3] text-[#1A1816] flex items-center justify-center mx-auto">
           <CheckCircle2 class="w-9 h-9" />
         </div>
         <h1 class="font-display font-extrabold text-3xl tracking-tight">Заказ принят!</h1>

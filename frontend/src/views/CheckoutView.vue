@@ -162,7 +162,7 @@ async function submitOrder() {
                   : 'border-[#DDD5C9] bg-[#FAF8F5] hover:border-[#1A1816]'
               "
             >
-              <component :is="opt.icon" class="w-4 h-4 text-[#D95D39] mb-2" />
+              <component :is="opt.icon" class="w-4 h-4 text-[#1A1816] mb-2" />
               <span class="block text-sm font-bold">{{ opt.label }}</span>
               <span class="block text-xs text-[#7A7267]">{{ opt.desc }}</span>
             </button>
@@ -191,7 +191,7 @@ async function submitOrder() {
         </div>
 
         <div class="rounded-2xl bg-[#FAF8F5] border border-[#E8E2D9] p-4 flex items-start gap-3">
-          <CheckCircle2 class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+          <CheckCircle2 class="w-5 h-5 text-[#1A1816] shrink-0 mt-0.5" />
           <div class="text-xs text-[#4A443E] leading-relaxed">
             <strong class="text-[#1A1816] block mb-0.5">Без онлайн-оплаты</strong>
             Сейчас ничего оплачивать не нужно. После отправки заявки мы проверим загруженные фотографии и свяжемся с вами для подтверждения заказа.

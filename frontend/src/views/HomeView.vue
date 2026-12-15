@@ -10,6 +10,11 @@ import {
   ShieldCheck,
   Clock,
   Heart,
+  Sun,
+  Mountain,
+  Flower2,
+  Coffee,
+  Plane,
 } from 'lucide-vue-next'
 import { api, formatPrice } from '../api/client'
 import type { Product } from '../types'
@@ -38,12 +43,12 @@ const filteredProducts = computed(() => {
 })
 
 const heroTiles = [
-  { bg: 'from-amber-200 via-orange-200 to-rose-200', caption: 'Лето 2026', emoji: '☀️' },
-  { bg: 'from-sky-200 via-indigo-200 to-purple-200', caption: 'Горы', emoji: '🏔️' },
-  { bg: 'from-emerald-200 via-teal-200 to-cyan-200', caption: 'Семья', emoji: '💛' },
-  { bg: 'from-rose-200 via-pink-200 to-amber-100', caption: 'Свадьба', emoji: '💐' },
-  { bg: 'from-stone-200 via-amber-100 to-orange-200', caption: 'Кофе утром', emoji: '☕' },
-  { bg: 'from-violet-200 via-fuchsia-200 to-rose-200', caption: 'Путешествия', emoji: '✈️' },
+  { bg: 'from-amber-200 via-orange-200 to-rose-200', caption: 'Лето 2026', icon: Sun },
+  { bg: 'from-sky-200 via-indigo-200 to-purple-200', caption: 'Горы', icon: Mountain },
+  { bg: 'from-emerald-200 via-teal-200 to-cyan-200', caption: 'Семья', icon: Heart },
+  { bg: 'from-rose-200 via-pink-200 to-amber-100', caption: 'Свадьба', icon: Flower2 },
+  { bg: 'from-stone-200 via-amber-100 to-orange-200', caption: 'Кофе утром', icon: Coffee },
+  { bg: 'from-violet-200 via-fuchsia-200 to-rose-200', caption: 'Путешествия', icon: Plane },
 ]
 
 function productCardGradient(type: string, index: number): string {
@@ -98,15 +103,15 @@ function productCardGradient(type: string, index: number): string {
 
           <div class="grid grid-cols-3 gap-4 pt-4 border-t border-[#E8E2D9]">
             <div class="flex items-center gap-2 text-xs sm:text-sm text-[#4A443E]">
-              <Clock class="w-4 h-4 text-[#D95D39] shrink-0" />
+              <Clock class="w-4 h-4 text-[#1A1816] shrink-0" />
               <span>Готово за 1–2 дня</span>
             </div>
             <div class="flex items-center gap-2 text-xs sm:text-sm text-[#4A443E]">
-              <ShieldCheck class="w-4 h-4 text-[#D95D39] shrink-0" />
+              <ShieldCheck class="w-4 h-4 text-[#1A1816] shrink-0" />
               <span>Защита от выцветания</span>
             </div>
             <div class="flex items-center gap-2 text-xs sm:text-sm text-[#4A443E]">
-              <Heart class="w-4 h-4 text-[#D95D39] shrink-0" />
+              <Heart class="w-4 h-4 text-[#1A1816] shrink-0" />
               <span>Ручная прессовка</span>
             </div>
           </div>
@@ -130,7 +135,7 @@ function productCardGradient(type: string, index: number): string {
                   class="w-full h-full rounded-lg bg-gradient-to-br flex flex-col items-center justify-center text-center p-2"
                   :class="tile.bg"
                 >
-                  <span class="text-2xl sm:text-3xl mb-1">{{ tile.emoji }}</span>
+                  <component :is="tile.icon" class="w-6 h-6 sm:w-7 sm:h-7 mb-1.5 text-[#1A1816]/75 stroke-[1.75]" />
                   <span class="text-[11px] font-semibold text-[#1A1816]/80">{{ tile.caption }}</span>
                 </div>
               </div>
@@ -297,7 +302,7 @@ function productCardGradient(type: string, index: number): string {
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div class="rounded-3xl bg-[#FAF8F5] p-7 border border-[#E8E2D9]">
-            <div class="w-12 h-12 rounded-2xl bg-[#FFF0EA] text-[#D95D39] flex items-center justify-center mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#EFEAE2] text-[#1A1816] flex items-center justify-center mb-4">
               <Upload class="w-6 h-6" />
             </div>
             <h3 class="font-display font-bold text-lg mb-2">1. Загрузите фотографии</h3>
@@ -307,7 +312,7 @@ function productCardGradient(type: string, index: number): string {
           </div>
 
           <div class="rounded-3xl bg-[#FAF8F5] p-7 border border-[#E8E2D9]">
-            <div class="w-12 h-12 rounded-2xl bg-[#FFF0EA] text-[#D95D39] flex items-center justify-center mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#EFEAE2] text-[#1A1816] flex items-center justify-center mb-4">
               <Crop class="w-6 h-6" />
             </div>
             <h3 class="font-display font-bold text-lg mb-2">2. Настройте кадр</h3>
@@ -317,7 +322,7 @@ function productCardGradient(type: string, index: number): string {
           </div>
 
           <div class="rounded-3xl bg-[#FAF8F5] p-7 border border-[#E8E2D9]">
-            <div class="w-12 h-12 rounded-2xl bg-[#FFF0EA] text-[#D95D39] flex items-center justify-center mb-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#EFEAE2] text-[#1A1816] flex items-center justify-center mb-4">
               <PackageCheck class="w-6 h-6" />
             </div>
             <h3 class="font-display font-bold text-lg mb-2">3. Получите готовый набор</h3>
@@ -350,7 +355,7 @@ function productCardGradient(type: string, index: number): string {
           :key="review.name"
           class="bg-white rounded-3xl p-6 border border-[#E8E2D9]"
         >
-          <div class="flex items-center gap-1 text-amber-500 mb-3">
+          <div class="flex items-center gap-1 text-[#1A1816] mb-3">
             <Star v-for="i in 5" :key="i" class="w-4 h-4 fill-current" />
           </div>
           <p class="text-sm text-[#4A443E] leading-relaxed mb-4">«{{ review.text }}»</p>
